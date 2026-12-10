@@ -1,15 +1,16 @@
-SQL Studies
+# SQL Studies
 
-This folder contains my SQL learning exercises and practical projects.
+This folder contains my SQL learning exercises, with a focus on how SQL
+can be used in software testing (QA).
 
-Topics
+## Topics
 - SQL fundamentals
 - Data insertion and queries
 - Database operations
-- SQL applied to Software Testing (QA)
+- SQL applied to software testing (QA)
 
-Tool
-MySQL
+## Tool
+- MySQL
 
-Learning Resource
-Gustavo Guanabara's MySQL Course.
+## Learning resource
+- Gustavo Guanabara's MySQL course (CursoEmVídeo)
