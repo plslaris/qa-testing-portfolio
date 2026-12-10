@@ -14,3 +14,10 @@ can be used in software testing (QA).
 
 ## Learning resource
 - Gustavo Guanabara's MySQL course (CursoEmVídeo)
+
+## Exercises
+| # | Exercise | Commands practiced |
+|---|----------|--------------------|
+| 01 | [INSERT INTO and SELECT](./challenge-01-insert-select) | INSERT INTO, VALUES, DEFAULT, SELECT |
+
+More exercises will be added as I progress.
