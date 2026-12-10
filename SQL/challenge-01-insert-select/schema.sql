@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS cadastro
+DEFAULT CHARACTER SET utf8mb4;
+
+USE cadastro;
+
+CREATE TABLE IF NOT EXISTS pessoas (
+    id INT NOT NULL AUTO_INCREMENT,
+    nome VARCHAR(30) NOT NULL,
+    nascimento DATE DEFAULT NULL,
+    sexo ENUM('M', 'F') DEFAULT NULL,
+    peso DECIMAL(5,2) DEFAULT NULL,
+    altura DECIMAL(3,2) DEFAULT NULL,
+    nacionalidade VARCHAR(20) DEFAULT 'Brasil',
+    PRIMARY KEY (id)
+) DEFAULT CHARSET = utf8mb4;
