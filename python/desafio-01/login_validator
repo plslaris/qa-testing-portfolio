@@ -1,20 +1,20 @@
-email_cadastrado = 'teste@email.com'
-senha_cadastrada = '12345678'
+registered_email = 'teste@email.com'
+registered_password = '12345678'
 
 email = input('Email: ')
-senha = input('Senha: ')
+password = input('Password: ')
 
 if email == '':
-    print('Email não pode estar vazio')
+    print('Email cannot be empty')
 
-elif senha == '':
-    print('Senha não pode estar vazia')
+elif password == '':
+    print('Password cannot be empty')
 
 elif '@' not in email:
-    print('Email inválido')
+    print('Invalid email')
 
-elif email == email_cadastrado and senha == senha_cadastrada:
-    print('Login aprovado.')
+elif email == registered_email and password == registered_password:
+    print('Login approved')
 
 else:
-    print('Email ou senha incorretos')
+    print('Incorrect email or password')
