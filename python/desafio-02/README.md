@@ -11,7 +11,9 @@ The program:
 - Displays each user's information
 
 ## How to run
-python test_data.py
+```
+python user_data.py
+```
 
 ## Python concepts practiced
 - Lists
