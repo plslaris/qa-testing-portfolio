@@ -2,7 +2,7 @@
 
 Bugs found during software testing practice, documented in a
 structured format: environment, steps to reproduce, expected vs.
-actual result, severity and evidence.
+actual result and severity.
 
 | ID | Title | Severity |
 |----|-------|----------|
