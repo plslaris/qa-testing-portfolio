@@ -12,7 +12,9 @@ The program checks:
 - Whether the provided credentials are incorrect
 
 ## How to run
+```
 python login_validator.py
+```
 
 The program asks for an email and a password. The registered credentials
 are fictional test data defined at the top of the file.
