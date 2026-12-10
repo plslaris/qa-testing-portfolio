@@ -18,7 +18,7 @@ building small, practical projects related to QA.
 ## Exercises
 | # | Exercise | Concepts practiced |
 |---|----------|--------------------|
-| 01 | [Login validator](./challenge-01-login-validator) | Variables, input(), conditionals, strings |
-| 02 | [Test data structure](./challenge-02-test-data) | Lists, dictionaries, for loops |
+| 01 | [Login validator](./desafio-01) | Variables, input(), conditionals, strings |
+| 02 | [Test data structure](./desafio-02) | Lists, dictionaries, for loops |
 
 More exercises will be added as I progress.
