@@ -1,33 +1,38 @@
-Login validator
+# Login Validator
 
-Objective
-
+## Objective
 Create a simple Python program to simulate login validation.
 
-Validations Performed
-
+## Validations performed
 The program checks:
-- Wheter the email was provided
-- Wheter the password was provided
-- Wheter the email contains @
-- Wheter the email and password are correct
-- Wheter the provided credentials are incorret
+- Whether the email was provided
+- Whether the password was provided
+- Whether the email contains `@`
+- Whether the email and password are correct
+- Whether the provided credentials are incorrect
 
-Python concepts practiced
+## How to run
+python login_validator.py
+
+The program asks for an email and a password. The registered credentials
+are fictional test data defined at the top of the file.
+
+## Python concepts practiced
 - Variables
-- input()
-- if, elif and else
+- `input()`
+- `if`, `elif` and `else`
 - Comparison operators
 - Logical operators
 - Strings
 
-QA connection
-
+## QA connection
 This exercise simulates validations that can be found on a login screen.
 
-Some test scenarios include:
-- Login with valid email password
-- Empty email
-- Empty password
-- Invalid email format
-- Incorret email or password
+### Test scenarios
+| Scenario | Expected result |
+|----------|-----------------|
+| Valid email and password | Login approved |
+| Empty email | Email cannot be empty |
+| Empty password | Password cannot be empty |
+| Email without `@` | Invalid email |
+| Wrong email or password | Incorrect email or password |
