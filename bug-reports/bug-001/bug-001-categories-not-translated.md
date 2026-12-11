@@ -9,7 +9,7 @@ names in the sidebar remain in English.
   a demo application for testing practice
 - Browser: Google Chrome 158.0.8127.108
 - OS: Windows 11
-- Date found: 11/12/2026
+- Date found: 2026-12-11
 
 ## Preconditions
 Home page open, language set to EN.
@@ -23,10 +23,11 @@ Home page open, language set to EN.
 Category names are displayed in French.
 
 ## Actual result
-Category names remain in English (e.g. "Hammer", "Grinder", "Saw").
+Category names remain in English, both main categories (e.g. "Hand
+Tools", "Power Tools") and subcategories (e.g. "Hammer", "Grinder").
 
 ## Reproducibility
-Always / reproduced 3 out of 3 attempts
+Always (3 out of 3 attempts)
 
 ## Severity
 Low
