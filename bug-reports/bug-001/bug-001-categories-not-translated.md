@@ -26,7 +26,7 @@ Category names are displayed in French.
 Category names remain in English (e.g. "Hammer", "Grinder", "Saw").
 
 ## Reproducibility
-[Always / reproduced 3 out of 3 attempts]
+Always / reproduced 3 out of 3 attempts
 
 ## Severity
 Low
