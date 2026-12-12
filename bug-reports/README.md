@@ -8,3 +8,4 @@ expected vs. actual result, severity and evidence.
 |----|-------|----------|
 | [001](./bug-001/bug-001-categories-not-translated.md) | Sidebar categories are not translated when the language is changed | Low |
 | [002](./bug-002/bug-002-sort-dropdown-not-working.md) | Product sort dropdown does not reorder the products | Medium |
+| [003](./bug-003/bug-003-checkout-last-name-input.md) | Typing in the Last Name field clears the First Name field and blocks checkout | High |
