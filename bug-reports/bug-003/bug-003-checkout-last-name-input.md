@@ -45,4 +45,5 @@ Always (3 out of 3 attempts).
 High. The checkout cannot be completed.
 
 ## Evidence
-![First Name cleared and Last Name empty after typing](./evidence/bug-003-screenshot.png)
+![First Name field cleared and Last Name empty after typing](./evidence/bug-003-screenshot.png)
+![Error shown when clicking Continue](./evidence/bug-003-error.png)
