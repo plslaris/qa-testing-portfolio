@@ -7,7 +7,8 @@ field instead. The Last Name field stays empty, so the checkout cannot
 be completed.
 
 ## Environment
-- Application: Sauce Demo (saucedemo.com)
+- Application: Sauce Demo (saucedemo.com), a demo application for
+  testing practice
 - User: problem_user
 - Browser: Google Chrome 159.0.8154.59
 - OS: Windows 11
