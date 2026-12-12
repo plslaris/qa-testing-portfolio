@@ -36,4 +36,4 @@ Always (3 out of 3 attempts).
 Medium
 
 ## Evidence
-![Sort set to Name (Z to A) while products keep the A to Z order](./bug-002-screenshot.png)
+![Sort set to Name (Z to A) while products keep the A to Z order](bug-002-screenshot.png)
