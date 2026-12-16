@@ -1,0 +1,203 @@
+{
+  "info": {
+    "_postman_id": "4d8b8290-ac63-4bf5-a01c-868ab378bba5",
+    "name": "Practice Software Testing API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57562903",
+    "_collection_link": "https://go.postman.co/collection/57562903-4d8b8290-ac63-4bf5-a01c-868ab378bba5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Products - page 1 hand-tools",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Returns 9 products per page\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.data.length).to.eql(9);",
+              "});",
+              "pm.test(\"Total is 25\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.total).to.eql(25);",
+              "})"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "QUERY",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"page\": \"1\",\r\n    \"by_category_slug\": \"hand-tools\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.practicesoftwaretesting.com/products",
+          "protocol": "https",
+          "host": [
+            "api",
+            "practicesoftwaretesting",
+            "com"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Products - page 2",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Current page is 2\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.current_page).to.eql(2);",
+              "});",
+              "pm.test(\"Page 2 starts at product 10\", function (){",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.from).to.eql(10);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "QUERY",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"page\": \"2\",\r\n    \"by_category_slug\": \"hand-tools\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.practicesoftwaretesting.com/products",
+          "protocol": "https",
+          "host": [
+            "api",
+            "practicesoftwaretesting",
+            "com"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Products - unknown category (xyz)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Unknown category returns total 0\", function (){",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.total).to.eql(0);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "QUERY",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"page\": \"1\",\r\n    \"by_category_slug\": \"xyz\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.practicesoftwaretesting.com/products",
+          "protocol": "https",
+          "host": [
+            "api",
+            "practicesoftwaretesting",
+            "com"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Products - page 4 (out of range)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Page beyond the last page returns an empty list\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.data).to.have.lengthOf(0);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "QUERY",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"page\": \"4\",\r\n    \"by_category_slug\": \"hand-tools\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.practicesoftwaretesting.com/products",
+          "protocol": "https",
+          "host": [
+            "api",
+            "practicesoftwaretesting",
+            "com"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
