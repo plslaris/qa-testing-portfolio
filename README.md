@@ -9,6 +9,7 @@ Foundation Level certification.
 - Exploratory testing and bug reporting (structured format)
 - Python applied to QA: input validation and test data handling
 - SQL (MySQL) for test data preparation and verification
+- API testing with Postman: requests, JSON bodies and automated tests
 
 ## Repository structure
 | Folder | Content |
@@ -16,10 +17,12 @@ Foundation Level certification.
 | [bug-reports](./bug-reports) | Defects documented with environment, steps to reproduce, expected vs. actual result and severity |
 | [python](./python) | Python exercises applied to QA |
 | [SQL](./SQL) | MySQL exercises for test data |
+| [postman](./postman) | Postman collection testing the product listing API, with automated checks |
 
 ## Tools and technologies
 - Python 3
 - MySQL
+- Postman
 - Git and GitHub
 
 ## Currently learning
