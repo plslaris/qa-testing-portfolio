@@ -11,6 +11,8 @@ from login import validate_login
 ])
 def test_login_scenarios(email, password, expected):
     assert validate_login(email, password) == expected
+
+
 @pytest.mark.xfail(reason='BUG-004: "a@" passes the email format check')
 def test_malformed_email_is_invalid():
     assert validate_login('a@', 'x') == 'Invalid email'
