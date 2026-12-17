@@ -10,6 +10,7 @@ Foundation Level certification.
 - Python applied to QA: input validation and test data handling
 - SQL (MySQL) for test data preparation and verification
 - API testing with Postman: requests, JSON bodies and automated tests
+- Test automation with Python and pytest
 
 ## Repository structure
 | Folder | Content |
@@ -21,13 +22,13 @@ Foundation Level certification.
 
 ## Tools and technologies
 - Python 3
+- Pytest
 - MySQL
 - Postman
 - Git and GitHub
 
 ## Currently learning
 - Test case design and regression testing
-- pytest (test automation with Python)
 - API testing with Postman
 - Jira
 - ISTQB Foundation Level
